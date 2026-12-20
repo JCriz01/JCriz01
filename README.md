@@ -20,10 +20,10 @@ A Discord-inspired chat project organized as a TypeScript monorepo.
 
 `TypeScript` · `Turborepo` · `TanStack Router`
 
-### ⚡ [Vibe](https://github.com/JCriz01/Vibe)
-A full-stack web project with a React frontend and a separate Express API.
+### 🏋️ [Flexify](https://github.com/JCriz01/Flexify)
+A fitness app that builds workout plans around your goals and equipment, lets you log sets as you lift, and charts your strength over time.
 
-`React` · `Vite` · `Express`
+`React Native` · `Expo` · `Supabase`
 
 ## Languages and Tools
 
